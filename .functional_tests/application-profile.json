@@ -1,0 +1,67 @@
+{
+  "applicationType": "HTML_UI",
+  "frameworkSignals": {
+    "springBoot": true,
+    "restController": true,
+    "mvcController": false,
+    "uiFramework": "HTML",
+    "hasUi": true,
+    "legacyEnterprise": false,
+    "openApiSpec": null,
+    "springBootPackage": "com.example.project"
+  },
+  "recommendedFunctionalTools": [
+    "PLAYWRIGHT"
+  ],
+  "endpoints": [
+    {
+      "method": "GET",
+      "path": "/api/attendance/fetch",
+      "source_file": "AttendanceController.java",
+      "controller": "AttendanceController"
+    },
+    {
+      "method": "GET",
+      "path": "/api/attendance/",
+      "source_file": "AttendanceController.java",
+      "controller": "AttendanceController"
+    },
+    {
+      "method": "POST",
+      "path": "/api/attendance/send-email",
+      "source_file": "AttendanceController.java",
+      "controller": "AttendanceController"
+    },
+    {
+      "method": "GET",
+      "path": "/api/attendance/history",
+      "source_file": "AttendanceController.java",
+      "controller": "AttendanceController"
+    },
+    {
+      "method": "GET",
+      "path": "/api/attendance/send-email-html",
+      "source_file": "AttendanceController.java",
+      "controller": "AttendanceController"
+    },
+    {
+      "method": "GET",
+      "path": "/api/attendance/send-weekly-email-html",
+      "source_file": "AttendanceController.java",
+      "controller": "AttendanceController"
+    },
+    {
+      "method": "GET",
+      "path": "/api/attendance/weekly-preview",
+      "source_file": "AttendanceController.java",
+      "controller": "AttendanceController"
+    }
+  ],
+  "uiRoutes": [],
+  "runtime": {
+    "requiresServerStartup": true,
+    "defaultPort": 8080,
+    "allocatedPort": 49674,
+    "baseUrl": "http://localhost:49674"
+  }
+}

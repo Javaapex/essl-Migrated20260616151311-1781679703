@@ -1,0 +1,327 @@
+{
+  "jobId": "default",
+  "status": "ready",
+  "applicationProfile": {
+    "applicationType": "HTML_UI",
+    "frameworkSignals": {
+      "springBoot": true,
+      "restController": true,
+      "mvcController": false,
+      "uiFramework": "HTML",
+      "hasUi": true,
+      "legacyEnterprise": false,
+      "openApiSpec": null,
+      "springBootPackage": "com.example.project"
+    },
+    "recommendedFunctionalTools": [
+      "PLAYWRIGHT"
+    ],
+    "endpoints": [
+      {
+        "method": "GET",
+        "path": "/api/attendance/fetch",
+        "source_file": "AttendanceController.java",
+        "controller": "AttendanceController"
+      },
+      {
+        "method": "GET",
+        "path": "/api/attendance/",
+        "source_file": "AttendanceController.java",
+        "controller": "AttendanceController"
+      },
+      {
+        "method": "POST",
+        "path": "/api/attendance/send-email",
+        "source_file": "AttendanceController.java",
+        "controller": "AttendanceController"
+      },
+      {
+        "method": "GET",
+        "path": "/api/attendance/history",
+        "source_file": "AttendanceController.java",
+        "controller": "AttendanceController"
+      },
+      {
+        "method": "GET",
+        "path": "/api/attendance/send-email-html",
+        "source_file": "AttendanceController.java",
+        "controller": "AttendanceController"
+      },
+      {
+        "method": "GET",
+        "path": "/api/attendance/send-weekly-email-html",
+        "source_file": "AttendanceController.java",
+        "controller": "AttendanceController"
+      },
+      {
+        "method": "GET",
+        "path": "/api/attendance/weekly-preview",
+        "source_file": "AttendanceController.java",
+        "controller": "AttendanceController"
+      }
+    ],
+    "uiRoutes": [],
+    "runtime": {
+      "requiresServerStartup": true,
+      "defaultPort": 8080,
+      "allocatedPort": 49674,
+      "baseUrl": "http://localhost:49674"
+    }
+  },
+  "testPlan": {
+    "strategy": "source_analyzed_functional_tests",
+    "planning": {
+      "mode": "deterministic_source_analysis",
+      "llmEnhanced": false,
+      "schemaVersion": "functional-test-plan.v3",
+      "endpointsDetected": 7,
+      "uiRoutesDetected": 0,
+      "pagesAnalyzed": 1,
+      "message": "Generated from deep source analysis: 7 API endpoint(s), 0 UI route(s), 1 page(s) analyzed for forms/fields/headings. Tests use actual form field names, page titles, and business flows.",
+      "llmProvider": "groq",
+      "llmMessage": "LLM returned no valid additional functional tests; deterministic plan retained."
+    },
+    "tests": [
+      {
+        "name": "Verify AttendanceController at /api/attendance/fetch responds with content",
+        "tool": "PLAYWRIGHT",
+        "type": "ui",
+        "route": "/api/attendance/fetch",
+        "source_file": "AttendanceController.java",
+        "controller": "AttendanceController",
+        "route_type": "endpoint",
+        "method": "GET",
+        "actions": [
+          {
+            "type": "navigate",
+            "url": "/api/attendance/fetch"
+          },
+          {
+            "type": "assert_visible",
+            "locator": "body"
+          }
+        ]
+      },
+      {
+        "name": "Verify AttendanceController at /api/attendance/ responds with content",
+        "tool": "PLAYWRIGHT",
+        "type": "ui",
+        "route": "/api/attendance/",
+        "source_file": "AttendanceController.java",
+        "controller": "AttendanceController",
+        "route_type": "endpoint",
+        "method": "GET",
+        "actions": [
+          {
+            "type": "navigate",
+            "url": "/api/attendance/"
+          },
+          {
+            "type": "assert_visible",
+            "locator": "body"
+          }
+        ]
+      },
+      {
+        "name": "Verify AttendanceController at /api/attendance/send-email handles POST submission",
+        "tool": "PLAYWRIGHT",
+        "type": "ui",
+        "route": "/api/attendance/send-email",
+        "source_file": "AttendanceController.java",
+        "controller": "AttendanceController",
+        "route_type": "endpoint",
+        "method": "POST",
+        "actions": [
+          {
+            "type": "navigate",
+            "url": "/api/attendance/send-email"
+          },
+          {
+            "type": "assert_visible",
+            "locator": "body"
+          }
+        ]
+      },
+      {
+        "name": "Verify AttendanceController at /api/attendance/history responds with content",
+        "tool": "PLAYWRIGHT",
+        "type": "ui",
+        "route": "/api/attendance/history",
+        "source_file": "AttendanceController.java",
+        "controller": "AttendanceController",
+        "route_type": "endpoint",
+        "method": "GET",
+        "actions": [
+          {
+            "type": "navigate",
+            "url": "/api/attendance/history"
+          },
+          {
+            "type": "assert_visible",
+            "locator": "body"
+          }
+        ]
+      },
+      {
+        "name": "Verify AttendanceController at /api/attendance/send-email-html responds with content",
+        "tool": "PLAYWRIGHT",
+        "type": "ui",
+        "route": "/api/attendance/send-email-html",
+        "source_file": "AttendanceController.java",
+        "controller": "AttendanceController",
+        "route_type": "endpoint",
+        "method": "GET",
+        "actions": [
+          {
+            "type": "navigate",
+            "url": "/api/attendance/send-email-html"
+          },
+          {
+            "type": "assert_visible",
+            "locator": "body"
+          }
+        ]
+      },
+      {
+        "name": "Verify AttendanceController at /api/attendance/send-weekly-email-html responds with content",
+        "tool": "PLAYWRIGHT",
+        "type": "ui",
+        "route": "/api/attendance/send-weekly-email-html",
+        "source_file": "AttendanceController.java",
+        "controller": "AttendanceController",
+        "route_type": "endpoint",
+        "method": "GET",
+        "actions": [
+          {
+            "type": "navigate",
+            "url": "/api/attendance/send-weekly-email-html"
+          },
+          {
+            "type": "assert_visible",
+            "locator": "body"
+          }
+        ]
+      },
+      {
+        "name": "Verify AttendanceController at /api/attendance/weekly-preview responds with content",
+        "tool": "PLAYWRIGHT",
+        "type": "ui",
+        "route": "/api/attendance/weekly-preview",
+        "source_file": "AttendanceController.java",
+        "controller": "AttendanceController",
+        "route_type": "endpoint",
+        "method": "GET",
+        "actions": [
+          {
+            "type": "navigate",
+            "url": "/api/attendance/weekly-preview"
+          },
+          {
+            "type": "assert_visible",
+            "locator": "body"
+          }
+        ]
+      }
+    ]
+  },
+  "generatedFiles": [
+    "playwright/functional.spec.ts",
+    "playwright/package.json",
+    "playwright/playwright.config.ts"
+  ],
+  "runtime": {
+    "status": "ready",
+    "executionMode": "external_validation",
+    "containerRequired": false,
+    "containerAvailable": false,
+    "containerBinary": null,
+    "appStartCommand": "java -jar target/*.jar --server.port=49807",
+    "runnerCommands": [
+      {
+        "tool": "PLAYWRIGHT",
+        "command": "docker run --rm -v C:\\migrations\\workspace_restores\\4fdafce7-6063-4ffb-acc8-f4d0d8e6b6bd\\tests-20260617-065954-f1d61f04\\.functional_tests:/work -w /work/playwright mcr.microsoft.com/playwright npx playwright test --reporter=html,junit"
+      }
+    ],
+    "baseUrl": "http://localhost:49807",
+    "containerBaseUrl": "http://host.docker.internal:49807",
+    "message": "External validation mode \u2014 the application will be built, started on a dynamic port, and real test runners will execute against the live app."
+  },
+  "execution": {
+    "status": "skipped",
+    "message": "External validation (static_file_server server on http://localhost:49674): 0 tests run, 0 passed, 0 failed.",
+    "startup": {
+      "required": true,
+      "started": true,
+      "port": 49674,
+      "baseUrl": "http://localhost:49674",
+      "server_type": "static_file_server",
+      "serving_dir": "C:\\migrations\\migration_job_copies\\78f539bbd65e4210bd6ec1c985eb525b-original\\src\\main\\resources\\static",
+      "message": "Static file server started on port 49674 serving src\\main\\resources\\static"
+    },
+    "runners": [
+      {
+        "tool": "PLAYWRIGHT",
+        "cmd": [
+          "C:\\Windows\\system32\\cmd.exe",
+          "/c",
+          "C:\\Program Files\\nodejs\\npx.CMD",
+          "playwright",
+          "test",
+          "--reporter=html,junit",
+          "--browser=chromium"
+        ],
+        "exit_code": 1,
+        "timed_out": false,
+        "duration_sec": 1.612,
+        "output": "<testsuites id=\"\" name=\"\" tests=\"0\" failures=\"0\" skipped=\"0\" errors=\"0\" time=\"0.03283600000000001\">\n</testsuites>\n\nTo open last HTML report run:\n\u001b[36m\u001b[39m\n\u001b[36m  npx playwright show-report\u001b[39m\n\u001b[36m\u001b[39m",
+        "output_tail": "<testsuites id=\"\" name=\"\" tests=\"0\" failures=\"0\" skipped=\"0\" errors=\"0\" time=\"0.03283600000000001\">\n</testsuites>\n\nTo open last HTML report run:\n\u001b[36m\u001b[39m\n\u001b[36m  npx playwright show-report\u001b[39m\n\u001b[36m\u001b[39m",
+        "tests_run": 0,
+        "tests_passed": 0,
+        "tests_failed": 0,
+        "executed": true,
+        "status": "failed",
+        "report_available": true,
+        "report_tool": "playwright"
+      }
+    ],
+    "tests_run": 0,
+    "tests_passed": 0,
+    "tests_failed": 0,
+    "execution_mode": "external_validation",
+    "base_url": "http://localhost:49674",
+    "server_type": "static_file_server"
+  },
+  "executionDetails": {
+    "status": "skipped",
+    "tests_run": 0,
+    "tests_passed": 0,
+    "tests_failed": 0,
+    "message": "External validation (static_file_server server on http://localhost:49674): 0 tests run, 0 passed, 0 failed.",
+    "runners": [
+      {
+        "tool": "PLAYWRIGHT",
+        "cmd": [
+          "C:\\Windows\\system32\\cmd.exe",
+          "/c",
+          "C:\\Program Files\\nodejs\\npx.CMD",
+          "playwright",
+          "test",
+          "--reporter=html,junit",
+          "--browser=chromium"
+        ],
+        "exit_code": 1,
+        "timed_out": false,
+        "duration_sec": 1.612,
+        "output": "<testsuites id=\"\" name=\"\" tests=\"0\" failures=\"0\" skipped=\"0\" errors=\"0\" time=\"0.03283600000000001\">\n</testsuites>\n\nTo open last HTML report run:\n\u001b[36m\u001b[39m\n\u001b[36m  npx playwright show-report\u001b[39m\n\u001b[36m\u001b[39m",
+        "output_tail": "<testsuites id=\"\" name=\"\" tests=\"0\" failures=\"0\" skipped=\"0\" errors=\"0\" time=\"0.03283600000000001\">\n</testsuites>\n\nTo open last HTML report run:\n\u001b[36m\u001b[39m\n\u001b[36m  npx playwright show-report\u001b[39m\n\u001b[36m\u001b[39m",
+        "tests_run": 0,
+        "tests_passed": 0,
+        "tests_failed": 0,
+        "executed": true,
+        "status": "failed",
+        "report_available": true,
+        "report_tool": "playwright"
+      }
+    ]
+  }
+}

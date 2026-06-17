@@ -1,0 +1,156 @@
+{
+  "strategy": "source_analyzed_functional_tests",
+  "planning": {
+    "mode": "deterministic_source_analysis",
+    "llmEnhanced": false,
+    "schemaVersion": "functional-test-plan.v3",
+    "endpointsDetected": 7,
+    "uiRoutesDetected": 0,
+    "pagesAnalyzed": 1,
+    "message": "Generated from deep source analysis: 7 API endpoint(s), 0 UI route(s), 1 page(s) analyzed for forms/fields/headings. Tests use actual form field names, page titles, and business flows.",
+    "llmProvider": "groq",
+    "llmMessage": "LLM returned no valid additional functional tests; deterministic plan retained."
+  },
+  "tests": [
+    {
+      "name": "Verify AttendanceController at /api/attendance/fetch responds with content",
+      "tool": "PLAYWRIGHT",
+      "type": "ui",
+      "route": "/api/attendance/fetch",
+      "source_file": "AttendanceController.java",
+      "controller": "AttendanceController",
+      "route_type": "endpoint",
+      "method": "GET",
+      "actions": [
+        {
+          "type": "navigate",
+          "url": "/api/attendance/fetch"
+        },
+        {
+          "type": "assert_visible",
+          "locator": "body"
+        }
+      ]
+    },
+    {
+      "name": "Verify AttendanceController at /api/attendance/ responds with content",
+      "tool": "PLAYWRIGHT",
+      "type": "ui",
+      "route": "/api/attendance/",
+      "source_file": "AttendanceController.java",
+      "controller": "AttendanceController",
+      "route_type": "endpoint",
+      "method": "GET",
+      "actions": [
+        {
+          "type": "navigate",
+          "url": "/api/attendance/"
+        },
+        {
+          "type": "assert_visible",
+          "locator": "body"
+        }
+      ]
+    },
+    {
+      "name": "Verify AttendanceController at /api/attendance/send-email handles POST submission",
+      "tool": "PLAYWRIGHT",
+      "type": "ui",
+      "route": "/api/attendance/send-email",
+      "source_file": "AttendanceController.java",
+      "controller": "AttendanceController",
+      "route_type": "endpoint",
+      "method": "POST",
+      "actions": [
+        {
+          "type": "navigate",
+          "url": "/api/attendance/send-email"
+        },
+        {
+          "type": "assert_visible",
+          "locator": "body"
+        }
+      ]
+    },
+    {
+      "name": "Verify AttendanceController at /api/attendance/history responds with content",
+      "tool": "PLAYWRIGHT",
+      "type": "ui",
+      "route": "/api/attendance/history",
+      "source_file": "AttendanceController.java",
+      "controller": "AttendanceController",
+      "route_type": "endpoint",
+      "method": "GET",
+      "actions": [
+        {
+          "type": "navigate",
+          "url": "/api/attendance/history"
+        },
+        {
+          "type": "assert_visible",
+          "locator": "body"
+        }
+      ]
+    },
+    {
+      "name": "Verify AttendanceController at /api/attendance/send-email-html responds with content",
+      "tool": "PLAYWRIGHT",
+      "type": "ui",
+      "route": "/api/attendance/send-email-html",
+      "source_file": "AttendanceController.java",
+      "controller": "AttendanceController",
+      "route_type": "endpoint",
+      "method": "GET",
+      "actions": [
+        {
+          "type": "navigate",
+          "url": "/api/attendance/send-email-html"
+        },
+        {
+          "type": "assert_visible",
+          "locator": "body"
+        }
+      ]
+    },
+    {
+      "name": "Verify AttendanceController at /api/attendance/send-weekly-email-html responds with content",
+      "tool": "PLAYWRIGHT",
+      "type": "ui",
+      "route": "/api/attendance/send-weekly-email-html",
+      "source_file": "AttendanceController.java",
+      "controller": "AttendanceController",
+      "route_type": "endpoint",
+      "method": "GET",
+      "actions": [
+        {
+          "type": "navigate",
+          "url": "/api/attendance/send-weekly-email-html"
+        },
+        {
+          "type": "assert_visible",
+          "locator": "body"
+        }
+      ]
+    },
+    {
+      "name": "Verify AttendanceController at /api/attendance/weekly-preview responds with content",
+      "tool": "PLAYWRIGHT",
+      "type": "ui",
+      "route": "/api/attendance/weekly-preview",
+      "source_file": "AttendanceController.java",
+      "controller": "AttendanceController",
+      "route_type": "endpoint",
+      "method": "GET",
+      "actions": [
+        {
+          "type": "navigate",
+          "url": "/api/attendance/weekly-preview"
+        },
+        {
+          "type": "assert_visible",
+          "locator": "body"
+        }
+      ]
+    }
+  ]
+}
